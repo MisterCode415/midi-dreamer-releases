@@ -2,7 +2,7 @@
 
 Make melodies with MIDI Lab, design sounds with MIDI Dreamer, and audition them from your AI assistant or DAW.
 
-[Download the latest release](https://github.com/MisterCode415/lionleaf-releases/releases/latest) · [All releases](https://github.com/MisterCode415/lionleaf-releases/releases)
+[Download the latest release](https://github.com/MisterCode415/midi-dreamer-releases/releases/latest) · [All releases](https://github.com/MisterCode415/midi-dreamer-releases/releases)
 
 ## Install on Mac
 
