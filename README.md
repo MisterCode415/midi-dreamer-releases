@@ -1,23 +1,68 @@
 # Lionleaf Companion
 
-Make melodies with MIDI Lab, design sounds with MIDI Dreamer, and audition them from your AI assistant or DAW.
+An audio suite built to work alongside language models. Compose with MIDI Lab, design sounds with MIDI Dreamer, cut up loops with Lionleaf Slice and shape the mix with Lionleaf Adapt, from your DAW or your AI assistant.
 
-[Download the latest release](https://github.com/MisterCode415/midi-dreamer-releases/releases/latest) · [All releases](https://github.com/MisterCode415/midi-dreamer-releases/releases)
+[Download the latest release](https://github.com/MisterCode415/midi-dreamer-releases/releases/latest) · [All releases](https://github.com/MisterCode415/midi-dreamer-releases/releases) · [Hear it](https://lionleaf.tech/products/midi-dreamer.html)
 
 ## Install on Mac
 
-Requires macOS 13 or later on Apple Silicon or Intel and a VST3 host for the instruments. Download the signed and notarized .pkg from Releases. The automatically generated source archives only contain this download guide.
+Requires macOS 13 or later on Apple Silicon or Intel and a VST3 host for the plugins. Download the signed and notarized .pkg from Releases. The automatically generated source archives only contain this guide.
 
 1. Run the installer and open **Lionleaf Companion** in Applications. Leave the app in Applications so your AI client and login service can find it.
-2. Close your DAW and select **Install plugins**. Reopen the DAW and rescan VST3 instruments. Choose MIDI Lab for clips and MIDI Dreamer for a standalone synth instrument.
+2. Close your DAW and select **Install plugins** for MIDI Lab and MIDI Dreamer. Choose **Install Slice** for the sampler and **Install Adapt** for the EQ. Reopen the DAW and rescan VST3 plugins.
 3. To use AI tools, close your installed Claude Desktop, Claude Code or Codex client, choose **Connect** in Companion, then reopen that client and approve the tools when prompted.
 4. Choose **Open MIDI Lab** to browse your library.
 
 The installer includes the runtime. You do not need to install Node or use Terminal. AI clients and a DAW are separate downloads.
 
-## Try it
+To update, run the new installer, open Companion and install the plugins again with your DAW closed.
+
+## What is included
+
+| Plugin | What it does |
+|---|---|
+| **MIDI Lab** | Holds the clips your assistant writes. Audition them at the project tempo and drag them to a track. |
+| **MIDI Dreamer** | A six-oscillator synth that also plays pictures, film and live input. |
+| **Lionleaf Slice** | A sampler that cuts a loop into its hits and rearranges them. |
+| **Lionleaf Adapt** | An EQ you can draw on, as a separate effect or built into Dreamer. |
+
+## Play Dreamer with a guitar
+
+Any source that plays one note at a time works, such as a guitar, a voice or a trumpet on a mic. Dreamer follows notes from a guitar's low E up four octaves.
+
+1. Put MIDI Dreamer on an instrument track and the guitar on an audio track.
+2. Send the guitar to Dreamer's Sidechain input. In Ableton Live, choose the guitar track in the Sidechain section of the device. In REAPER, send the guitar track to Dreamer's track on spare channels and connect them to the Sidechain inputs in the pin connector.
+3. Click **Guitar: Off** at the top of Dreamer. **Notes** waits for the pitch, about 10 ms on the high strings and up to 30 ms on the low E. **Fast** starts right on the pick and then corrects the pitch.
+4. Play single notes. Chords are not split into notes.
+
+Click **In** at the bottom left to see the input, the note and what it moves. To let the input turn a knob, right-click the knob and pick a source: level, brightness, attack or pitch. Level, brightness and attack also work with chords, drums and full tracks.
+
+## Cut up a loop with Slice
+
+1. Load Lionleaf Slice on an instrument track and drop a WAV, AIFF, FLAC, MP3 or M4A file on it.
+2. Set **Sensitivity** until the markers sit on the hits you want. Drag a marker to move it, double-click to add one.
+3. Play the slices from C1 up, or set **Keys play** to Kit, Keys or Loop. **Play** runs the whole loop.
+4. Press **Shake up**, **Shake alike**, **Stutter**, **Flip** or the other Rearrange buttons for a new loop. Undo takes back each press.
+5. Drag **Stems**, **Loop**, **Slice** or **MIDI** onto a track.
+
+Kicks, snares, hats, pitched sounds and the rest each play through a lane with its own EQ, saturation, compressor and sends.
+
+## Play a picture or a film
+
+Click **Sketch** in Dreamer and add an image or a video, then hold a note. Trim a clip to the part you like, mask one area of the picture, and use **Crossfade** if the loop restarts too hard. The Film page plays the whole spectrum with up to 2,048 sine waves per note.
+
+## Try it with your assistant
 
 > Compose an eight-bar progressive house hook in A minor at 124 BPM and send it to MIDI Lab. Design a warm saw pluck, render it over the hook, and compare three variations before saving the best one as a new preset.
+
+> Look at the groups in the sampler. Tell me what each one is, put any vocal chops in a lane called Voice, and give that lane some reverb.
+
+## If something is not working
+
+- **A plugin does not show up.** Check that you pressed its install button in Companion, then rescan VST3 plugins in your DAW.
+- **Save failed in Dreamer.** Open the newest Companion once. It restarts the local library, which may still be running an older version.
+- **Crackles with many tracks.** Set Quality to High or Universal.
+- **The guitar does not trigger notes.** Click **In** in Dreamer. If nothing moves, the sidechain is not routed yet.
 
 ## Local storage
 
