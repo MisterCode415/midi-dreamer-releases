@@ -28,12 +28,13 @@ To update, run the new installer, open Companion and install the plugins again w
 
 ## Play Dreamer with a guitar
 
-Any source that plays one note at a time works, such as a guitar, a voice or a trumpet on a mic. Dreamer follows notes from a guitar's low E up four octaves.
+Any source that plays one note at a time works best, such as a guitar, a voice or a trumpet on a mic. Dreamer follows notes from a guitar's low E up four octaves.
 
 1. Put MIDI Dreamer on an instrument track and the guitar on an audio track.
 2. Send the guitar to Dreamer's Sidechain input. In Ableton Live, choose the guitar track in the Sidechain section of the device. In REAPER, send the guitar track to Dreamer's track on spare channels and connect them to the Sidechain inputs in the pin connector.
-3. Click **Guitar: Off** at the top of Dreamer. **Notes** waits for the pitch, about 10 ms on the high strings and up to 30 ms on the low E. **Fast** starts right on the pick and then corrects the pitch.
-4. Play single notes. Chords are not split into notes.
+3. Click **Guitar: Off** at the top of Dreamer. A small panel opens. **Notes** waits for the pitch, about 10 ms on the high strings and up to 30 ms on the low E. **Fast** starts right on the pick and then corrects the pitch. **Poly** is experimental and plays several notes at once. It suits riffs and ringing arpeggios better than strummed chords.
+4. Set **Sensitivity** so your softest picks cross the line on the meter and string noise does not.
+5. To stay in key, choose a key and scale under **Auto-tune**. **Retune** sets how fast notes are pulled in. Slower keeps more of your vibrato and bends.
 
 Click **In** at the bottom left to see the input, the note and what it moves. To let the input turn a knob, right-click the knob and pick a source: level, brightness, attack or pitch. Level, brightness and attack also work with chords, drums and full tracks.
 
@@ -60,9 +61,9 @@ Click **Sketch** in Dreamer and add an image or a video, then hold a note. Trim 
 ## If something is not working
 
 - **A plugin does not show up.** Check that you pressed its install button in Companion, then rescan VST3 plugins in your DAW.
-- **Save failed in Dreamer.** Open the newest Companion once. It restarts the local library, which may still be running an older version.
+- **Save failed in Dreamer.** Install the latest Companion and open it once. The local library may still be running an older version.
 - **Crackles with many tracks.** Set Quality to High or Universal.
-- **The guitar does not trigger notes.** Click **In** in Dreamer. If nothing moves, the sidechain is not routed yet.
+- **The guitar does not trigger notes.** Click **In** in Dreamer. If nothing moves, the sidechain is not routed yet. If it moves but nothing plays, raise Sensitivity in the Guitar panel.
 
 ## Local storage
 
