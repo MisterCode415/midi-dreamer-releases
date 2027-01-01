@@ -1,30 +1,45 @@
 # Lionleaf Companion
 
-An audio suite built to work alongside language models. Compose with MIDI Lab, design sounds with MIDI Dreamer, cut up loops with Lionleaf Slice and shape the mix with Lionleaf Adapt, from your DAW or your AI assistant.
+An audio suite built to work alongside language models. Write a whole song in Mane, our own DAW, or use the plugins in yours: synths, drums, a sampler, a guitar rig, a vocal chain, mixing and mastering. Work by hand, or ask your AI assistant.
 
-[Download the latest release](https://github.com/MisterCode415/midi-dreamer-releases/releases/latest) · [All releases](https://github.com/MisterCode415/midi-dreamer-releases/releases) · [Hear it](https://lionleaf.tech/products/midi-dreamer.html)
+[Download the latest release](https://github.com/MisterCode415/midi-dreamer-releases/releases/latest) · [All releases](https://github.com/MisterCode415/midi-dreamer-releases/releases) · [Hear it](https://lionleaf.tech/products/midi-dreamer.html) · [Read the guides](https://lionleaf.tech/products/midi-dreamer/docs)
 
 ## Install on Mac
 
 Requires macOS 13 or later on Apple Silicon or Intel and a VST3 host for the plugins. Download the signed and notarized .pkg from Releases. The automatically generated source archives only contain this guide.
 
 1. Run the installer and open **Lionleaf Companion** in Applications. Leave the app in Applications so your AI client and login service can find it.
-2. Close your DAW and select **Install plugins** for MIDI Lab and MIDI Dreamer. Choose **Install Slice** for the sampler and **Install Adapt** for the EQ. Reopen the DAW and rescan VST3 plugins.
-3. To use AI tools, close your installed Claude Desktop, Claude Code or Codex client, choose **Connect** in Companion, then reopen that client and approve the tools when prompted.
+2. Close your DAW and select **Install plugins** for MIDI Lab and MIDI Dreamer. Every other plugin, and the Mane app, has an **Install** button of its own. Reopen the DAW and rescan VST3 plugins.
+3. To use AI tools, close your installed Claude Desktop, Claude Code, Codex or Antigravity client, choose **Connect** in Companion, then reopen that client and approve the tools when prompted.
 4. Choose **Open MIDI Lab** to browse your library.
 
 The installer includes the runtime. You do not need to install Node or use Terminal. AI clients and a DAW are separate downloads.
 
 To update, run the new installer, open Companion and install the plugins again with your DAW closed.
 
+## Install on Windows
+
+The Windows version is a beta for 64-bit Windows 10 or later. Download the Setup.exe from Releases. It isn't signed yet, so Windows may warn about an unknown publisher: choose **More info**, then **Run anyway**. Tick the plugins you want. Mane is in the Start menu afterwards.
+
 ## What is included
 
 | Plugin | What it does |
 |---|---|
+| **Lionleaf Mane** | A DAW you can play by hand or talk to. Record, write, arrange, mix and bounce a song. |
 | **MIDI Lab** | Holds the clips your assistant writes. Audition them at the project tempo and drag them to a track. |
-| **MIDI Dreamer** | A six-oscillator synth that also plays pictures, film and live input. |
+| **MIDI Dreamer** | A synth that also plays recordings, pictures, film and live input, and opens Serum presets. |
+| **Lionleaf AmonRa** | A synth you play by moving in front of your webcam. |
 | **Lionleaf Slice** | A sampler that cuts a loop into its hits and rearranges them. |
+| **Lionleaf Pounce** | A drum machine that makes its drums from scratch, or sorts your sample folders and rolls kits from them. |
+| **Lionleaf Maw** | A guitar rig, from clean to very heavy. |
+| **Lionleaf Growl** | Distortion for guitar, bass and synths. |
+| **Lionleaf Eko** | Delay and space. |
+| **Lionleaf Vox** | A vocal chain that fits itself to the singer. |
 | **Lionleaf Adapt** | An EQ you can draw on, as a separate effect or built into Dreamer. |
+| **Lionleaf Duck Hunter** | Makes room between tracks. |
+| **Lionleaf Finish** | A mastering chain with a true peak limiter. |
+
+Each one has [its own guide](https://lionleaf.tech/products/midi-dreamer/docs).
 
 ## Play Dreamer with a guitar
 
@@ -50,7 +65,15 @@ Kicks, snares, hats, pitched sounds and the rest each play through a lane with i
 
 ## Play a picture or a film
 
-Click **Sketch** in Dreamer and add an image or a video, then hold a note. Trim a clip to the part you like, mask one area of the picture, and use **Crossfade** if the loop restarts too hard. The Film page plays the whole spectrum with up to 2,048 sine waves per note.
+Click **Sketch** in Dreamer and add an image or a video, then hold a note. Trim a clip to the part you like, mask one area of the picture, and use **Crossfade** if the loop restarts too hard. Click **Play on keys** and every note plays the picture or video from its start, with up to 2,048 sine waves.
+
+## Play any recording
+
+Open the **Spectral** page in Dreamer. Press **Load a sound**, or pick one of the six built-in sounds, turn up **Mix** and set **Play** to Loop. Dreamer takes the recording's own pitch out, so it plays in tune on every key. [More in the guide](https://lionleaf.tech/products/midi-dreamer/dreamer#spectral).
+
+## Bring Serum presets
+
+Click **Import** in Dreamer and pick a .fxp or .SerumPreset file, or drop one on the window. The result is a translation and not a copy, and a message lists what changed. [See what carries over](https://lionleaf.tech/products/midi-dreamer/dreamer#serum-presets). Serum is made by Xfer Records, which has no part in Dreamer.
 
 ## Try it with your assistant
 
