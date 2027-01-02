@@ -9,13 +9,13 @@ An audio suite built to work alongside language models. Write a whole song in Ma
 Requires macOS 13 or later on Apple Silicon or Intel and a VST3 host for the plugins. Download the signed and notarized .pkg from Releases. The automatically generated source archives only contain this guide.
 
 1. Run the installer and open **Lionleaf Companion** in Applications. Leave the app in Applications so your AI client and login service can find it.
-2. Close your DAW and select **Install plugins** for MIDI Lab and MIDI Dreamer. Every other plugin, and the Mane app, has an **Install** button of its own. Reopen the DAW and rescan VST3 plugins.
+2. Close your DAW and select **Install all** for every plugin and the Mane app, or **Install** beside the ones you want. Reopen the DAW and rescan VST3 plugins.
 3. To use AI tools, close your installed Claude Desktop, Claude Code, Codex or Antigravity client, choose **Connect** in Companion, then reopen that client and approve the tools when prompted.
 4. Choose **Open MIDI Lab** to browse your library.
 
 The installer includes the runtime. You do not need to install Node or use Terminal. AI clients and a DAW are separate downloads.
 
-To update, run the new installer, open Companion and install the plugins again with your DAW closed.
+To update, run the new installer, then open Companion with your DAW closed and select **Update all**.
 
 ## Install on Windows
 
@@ -73,7 +73,7 @@ Open the **Spectral** page in Dreamer. Press **Load a sound**, or pick one of th
 
 ## Bring Serum presets
 
-Click **Import** in Dreamer and pick a .fxp or .SerumPreset file, or drop one on the window. The result is a translation and not a copy, and a message lists what changed. [See what carries over](https://lionleaf.tech/products/midi-dreamer/dreamer#serum-presets). Serum is made by Xfer Records, which has no part in Dreamer.
+Click **Import** in Dreamer and pick .fxp or .SerumPreset files, or a whole folder, or drop them on the window. The result is a translation and not a copy, and after a single import a message lists what changed. [See what carries over](https://lionleaf.tech/products/midi-dreamer/dreamer#serum-presets). Serum is made by Xfer Records, which has no part in Dreamer.
 
 ## Try it with your assistant
 
